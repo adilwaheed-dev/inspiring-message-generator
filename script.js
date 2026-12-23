@@ -35,13 +35,13 @@ function output() {
     const openingRand = getRandomIndex(openingStatement.length);
     const actionableRand = getRandomIndex(actionable.length);
     
-    return `\n--------------------------------------
+    return `\n-----------------------------------------------------------------
     \n${openingStatement[openingRand]}
     \n==================================================================\n
-    \n${data[quoteRand].text}\n\n----${data[quoteRand].author}
-    \n==================================================================\nSo,\n
+    \n\"${data[quoteRand].text}\"\n\n---- ${data[quoteRand].author}
+    \n==================================================================\n\nSo,\n
     ${actionable[actionableRand]}
-    \n---------------------------------------`;
+    \n------------------------------------------------------------------`;
 }
 
 console.log(output());
